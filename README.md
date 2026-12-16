@@ -8,6 +8,8 @@ Busco **vagas Júnior em Full Stack, Front-end ou Back-end**, de preferência re
 
 ## Projetos para explorar
 
+**[Testar o Nexa CRM sem login](https://nexa-crm-caroline-augusto.grittymedal6.chatgpt.site)** · Explore o painel, filtre os leads por status e consulte oportunidades com dados fictícios.
+
 | Projeto | O que você encontra no código |
 | --- | --- |
 | [Nexa CRM](https://github.com/CarolAugust/frontend-nexa-crm) · [Back-end](https://github.com/CarolAugust/backend-nexa-crm) | CRM de demonstração com um painel em TypeScript que consulta uma API e exibe indicadores de clientes, leads e oportunidades. |
